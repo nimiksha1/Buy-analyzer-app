@@ -1,0 +1,16 @@
+# Node
+node_modules/
+reactapp/node_modules/
+reactapp/node_modules/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+dist/
+build/
+reactapp/build/
+
+# Cache
+.cache/
+*.pack
